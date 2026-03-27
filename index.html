@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 01: Multi-Break Grid</title>
+
+    <!-- ✅ Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+    <!-- Header -->
+    <div class="bg-primary text-white text-center p-4 rounded">
+        <h2>Lab 01: Multi-Break Grid</h2>
+        <p>Mastering Responsive Layouts with Bootstrap 12-Column System</p>
+    </div>
+
+    <!-- Task Box -->
+    <div class="bg-light p-3 mt-4 rounded">
+        <h5>Quick Focus Task:</h5>
+        <p>Modify the column classes in the grid below to achieve:</p>
+        <ol>
+            <li>Mobile: 1 item per row (use col-12)</li>
+            <li>Tablets: 2 items per row (use col-md-6)</li>
+            <li>Desktops: 3 items per row (use col-lg-4)</li>
+        </ol>
+    </div>
+
+    <!-- Grid -->
+    <div class="row mt-4">
+
+        <div class="col-12 col-md-6 col-lg-4 p-2">
+            <div class="border p-4 text-center">Card 1</div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 p-2">
+            <div class="border p-4 text-center">Card 2</div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 p-2">
+            <div class="border p-4 text-center">Card 3</div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 p-2">
+            <div class="border p-4 text-center">Card 4</div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 p-2">
+            <div class="border p-4 text-center">Card 5</div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 p-2">
+            <div class="border p-4 text-center">Card 6</div>
+        </div>
+
+    </div>
+
+    <!-- Summary -->
+    <div class="bg-light p-3 mt-4 rounded">
+        <h5>Concept Summary</h5>
+        <p>
+            Bootstrap uses a 12-column grid system. 
+            col-12 = full width (mobile), 
+            col-md-6 = half width (tablet), 
+            col-lg-4 = one-third width (desktop).
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
